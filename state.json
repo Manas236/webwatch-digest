@@ -1,0 +1,67 @@
+{
+  "version": 8,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "config_state_manager.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "web_monitor.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "digest_generator.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "email_sender.py": {
+      "name": "email_sender.py",
+      "module": "reporting",
+      "dependencies": [
+        "config_state_manager.py"
+      ],
+      "status": "skipped",
+      "failures": 1
+    },
+    "page_parser.py": {
+      "name": "page_parser.py",
+      "module": "web",
+      "dependencies": [],
+      "status": "completed",
+      "failures": 1
+    },
+    "scheduler.py": {
+      "name": "scheduler.py",
+      "module": "core",
+      "dependencies": [
+        "config_state_manager.py",
+        "web_monitor.py"
+      ],
+      "status": "completed",
+      "failures": 1
+    },
+    "history_manager.py": {
+      "name": "history_manager.py",
+      "module": "core",
+      "dependencies": [
+        "config_state_manager.py",
+        "web_monitor.py",
+        "digest_generator.py"
+      ],
+      "status": "skipped",
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-04-14T13:56:50.675745"
+}
